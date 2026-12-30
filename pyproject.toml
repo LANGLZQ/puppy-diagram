@@ -1,0 +1,10 @@
+[project]
+name = "puppy-diagram"
+version = "1.0.0"
+description = "小狗流程图：节点连线编辑、形状库、自动布局、SVG 导出、Mermaid 导入导出（无广告）"
+requires-python = ">=3.9"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
